@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amen Ouertani — Full-Stack Engineer &amp; Cloud / Cybersecurity</title>
+  <meta name="description" content="Portfolio of Amen Allah Ouertani — full-stack engineer and engineering student in Cloud & Cybersecurity. MERN, Spring Boot, .NET, creative & multimedia work." />
+  <meta property="og:title" content="Amen Ouertani — Full-Stack Engineer" />
+  <meta property="og:description" content="Portfolio of Amen Allah Ouertani — full-stack engineer &amp; Ingénieur Cloud &amp; Cybersecurity." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="amen.jpg" />
+  <link rel="icon" href="amen.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Background accent -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#home" aria-label="Home">AO<span class="dot">.</span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button id="menuToggle" class="icon-btn nav__burger" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__inner reveal">
+        <div class="hero__photo">
+          <img src="amen.jpg" alt="Portrait of Amen Allah Ouertani" />
+          <span class="hero__status" role="text"><i></i>Open to work</span>
+        </div>
+        <div class="hero__text">
+          <p class="hero__greeting">Hi, I'm</p>
+          <h1 class="hero__name">Amen <span class="accent">Ouertani</span></h1>
+          <p class="hero__role" data-rotate="Full-Stack Engineer;Cloud &amp; Cybersecurity Engineer;Video Content Creator;Backend &amp; APIs">Full-Stack Engineer</p>
+          <p class="hero__sub">
+            I build scalable web applications across the stack. I'm currently studying for my
+            <strong>Ingénieur Cloud &amp; Cybersecurity</strong> degree — and I also produce
+            video content and creative edits.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">View my work</a>
+            <a class="btn" href="CV-amen-ouertani-EN.pdf" download>Download CV</a>
+          </div>
+          <div class="hero__socials">
+            <a href="https://github.com/kraken-amen" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5 1.5 4.65 1.5 10.96c0 5.08 3.3 9.39 7.86 10.88.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-1.29.64-2.57.9-3.72.9-2.84 0-5.16-1.66-5.16-4.55 0-1.46.7-2.73 1.83-3.64-.19-.34-.84-1.75.19-3.66 0 0 1.49-.37 4.87 1.83a16.9 16.9 0 0 1 4.42-.6c1.5 0 2.96.2 4.33.6 3.38-2.19 4.86-1.83 4.86-1.83 1.04 1.91.39 3.32.2 3.66 1.12.91 1.82 2.18 1.82 3.64 0 2.89-2.32 4.55-5.17 4.55-1.14 0-2.42-.26-3.7-1.02v1.23c0 .31.21.68.8.56 4.56-1.49 7.86-5.8 7.86-10.88C22.5 4.65 18.35.5 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/ouertani-amen-207bb5292/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM3.57 20.45h3.55V9h-3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="mailto:krakenamen@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+            </a>
+            <a href="tel:+21627660540" aria-label="Phone">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__label">01 — About</span>
+        <h2 class="section__title">Who I am</h2>
+      </div>
+      <div class="about-grid">
+        <p class="reveal">
+          I'm a results-driven full-stack engineer with a solid software engineering foundation,
+          working across modern JavaScript frameworks (React, Next.js, Node.js) and backend
+          architectures (PHP, Spring Boot, .NET). I build scalable web applications, optimize
+          databases, and design intuitive interfaces — with a proven ability to deliver
+          production-ready code.
+        </p>
+        <p class="reveal">
+          I'm currently studying my
+          <strong>Ingénieur Cloud &amp; Cybersecurity</strong> degree, while continuing to
+          contribute across full-stack development, backend design, and
+          <strong>creative video content &amp; editing</strong>.
+        </p>
+        <div class="about-facts">
+          <div class="fact reveal"><span class="fact__num">2026</span><span class="fact__label">PFE @ Tunisie Telecom</span></div>
+          <div class="fact reveal"><span class="fact__num">5+</span><span class="fact__label">Academic projects shipped</span></div>
+          <div class="fact reveal"><span class="fact__num">EN · FR · AR</span><span class="fact__label">Working languages</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__label">02 — Skills</span>
+        <h2 class="section__title">What I work with</h2>
+      </div>
+      <div class="logos reveal" aria-label="Technologies I use">
+        <span class="logo" title="React"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#61DAFB" stroke-width="1"><circle cx="12" cy="12" r="2" fill="#61DAFB" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg></span>
+        <span class="logo" title="TypeScript" style="background:#3178C1">TS</span>
+        <span class="logo logo--js" title="JavaScript">JS</span>
+        <span class="logo" title="Node.js" style="background:#3C873A">Node</span>
+        <span class="logo" title="PHP" style="background:#777BB3">PHP</span>
+        <span class="logo" title="Java" style="background:#F8981D">J</span>
+        <span class="logo" title="Spring Boot" style="background:#6CC049">SB</span>
+        <span class="logo" title=".NET" style="background:#512BD4">.NET</span>
+        <span class="logo" title="MongoDB" style="background:#4AA02F">M</span>
+        <span class="logo" title="MySQL" style="background:#00758F">SQL</span>
+        <span class="logo" title="Docker" style="background:#1D63ED">D</span>
+        <span class="logo" title="Git" style="background:#F05138">Git</span>
+        <span class="logo" title="Adobe Illustrator" style="background:#FF9A00">Ai</span>
+        <span class="logo" title="Premiere / Video editing" style="background:#0298DA">Pr</span>
+        <span class="logo" title="Figma" style="background:var(--surface)"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="3" width="8" height="8" rx="2" fill="#F24E1E"/><rect x="13" y="3" width="8" height="8" rx="2" fill="#FF7262"/><rect x="3" y="13" width="8" height="8" rx="2" fill="#A259FF"/><circle cx="17" cy="17" r="4" fill="#1ABCFF"/></svg></span>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Web &amp; Full-Stack</h3>
+          <div class="chips">
+            <span class="chip">JavaScript / TypeScript</span><span class="chip">React</span>
+            <span class="chip">Next.js</span><span class="chip">Node.js</span>
+            <span class="chip">Express</span><span class="chip">PHP</span>
+            <span class="chip">Laravel</span><span class="chip">MERN</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Backend &amp; Enterprise</h3>
+          <div class="chips">
+            <span class="chip">Spring Boot</span><span class="chip">.NET</span>
+            <span class="chip">Java</span><span class="chip">Python</span><span class="chip">C</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Cloud &amp; Cybersecurity</h3>
+          <div class="chips">
+            <span class="chip">Cloud fundamentals</span><span class="chip">Network security</span>
+            <span class="chip">Access control &amp; auth</span><span class="chip">Docker</span>
+          </div>
+          <p class="skill-note">Current engineering focus</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Databases &amp; DevOps</h3>
+          <div class="chips">
+            <span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">PL/SQL</span>
+            <span class="chip">Docker</span><span class="chip">Git / GitHub</span><span class="chip">Postman</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Creative &amp; Video Content</h3>
+          <div class="chips">
+            <span class="chip">Video content &amp; editing</span><span class="chip">VFX</span>
+            <span class="chip">Adobe Illustrator</span><span class="chip">Figma</span>
+            <span class="chip">Motion / graphic design</span>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Arabic — native</span><span class="chip">English — professional</span>
+            <span class="chip">French — working proficiency</span><span class="chip">Italian — basics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="section__head reveal">
+        <span class="section__label">03 — Education</span>
+        <h2 class="section__title">Where I trained</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <span class="timeline__range">2022 — 2026</span>
+            <h3>Business Intelligence / Management Information Systems</h3>
+            <p>Faculty of Economics and Management of Nabeul (FSEG Nabeul) — Baccalaureate in 2023</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__body">
+            <span class="timeline__range">2026 → Present</span>
+            <h3>Ingénieur Cloud &amp; Cybersecurity</h3>
+            <p>I'm currently studying for this engineering degree — deepening cloud architecture, network security, and secure systems design alongside my full-stack work</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section__head reveal">
+        <span class="section__label">04 — Experience</span>
+        <h2 class="section__title">Where I've worked</h2>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-card__head">
+          <div>
+            <h3>Tunisie Telecom</h3>
+            <p class="exp-card__role">Graduation Internship (PFE) — Inventory Management Application</p>
+          </div>
+          <span class="exp-card__range">Feb 2026 – Jun 2026</span>
+        </div>
+        <ul class="exp-card__points">
+          <li><strong>Auth &amp; actors</strong> — secure authentication system and role-based access control</li>
+          <li><strong>Stock management</strong> — complete modules for product management and stock-level tracking</li>
+          <li><strong>Validation circuit &amp; logistics</strong> — dynamic validation flow to manage and trace logistic flows</li>
+          <li><strong>Dashboard &amp; configuration</strong> — interactive dashboard with full data traceability and system parameter management</li>
+        </ul>
+        <div class="chips">
+          <span class="chip chip--mono">MERN</span><span class="chip chip--mono">MongoDB</span>
+          <span class="chip chip--mono">Express</span><span class="chip chip--mono">React</span><span class="chip chip--mono">Node.js</span>
+        </div>
+        <a class="link exp-card__repo" href="https://github.com/kraken-amen/gestion_stock" target="_blank" rel="noopener">View the PFE repo · gestion_stock →</a>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__label">05 — Projects</span>
+        <h2 class="section__title">Selected work</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-card__icon">🛒</div>
+          <h3>E-Commerce Platform</h3>
+          <p>Product catalog, dynamic cart management, and a fully responsive experience.</p>
+          <div class="chips"><span class="chip chip--mono">MERN</span><span class="chip chip--mono">React</span></div>
+          <a class="link" href="https://github.com/kraken-amen/E-commerce-platform" target="_blank" rel="noopener">E-commerce-platform →</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-card__icon">🎓</div>
+          <h3>Location de Voiture</h3>
+          <p>Car rental application built with the MVC pattern in PHP and SQL.</p>
+          <div class="chips"><span class="chip chip--mono">PHP</span><span class="chip chip--mono">MVC</span><span class="chip chip--mono">SQL</span></div>
+          <a class="link" href="https://github.com/kraken-amen/Location-de-voiture" target="_blank" rel="noopener">Location-de-voiture →</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-card__icon">📱</div>
+          <h3>Android Voting App</h3>
+          <p>Mobile voting application with back-end integration, built alongside a Spring Boot service.</p>
+          <div class="chips"><span class="chip chip--mono">Android</span><span class="chip chip--mono">Spring Boot</span></div>
+          <a class="link" href="https://github.com/kraken-amen/voting_sys_Mobile" target="_blank" rel="noopener">voting_sys_Mobile →</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-card__icon">⭕</div>
+          <h3>Tic-Tac-Toe — X vs O</h3>
+          <p>Dynamic game built with Next.js, focused on clean logic and UI state management.</p>
+          <div class="chips"><span class="chip chip--mono">Next.js</span><span class="chip chip--mono">TypeScript</span></div>
+          <a class="link" href="https://github.com/kraken-amen/Tic-tac-toe-X-vs-O-" target="_blank" rel="noopener">Tic-tac-toe-X-vs-O- →</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-card__icon">✅</div>
+          <h3>List To-Do</h3>
+          <p>My first React project — a clean task management app.</p>
+          <div class="chips"><span class="chip chip--mono">React</span></div>
+          <a class="link" href="https://github.com/kraken-amen/list-to-do" target="_blank" rel="noopener">list-to-do →</a>
+        </article>
+        <article class="project-card project-card--more reveal">
+          <h3>More on GitHub</h3>
+          <p>Stock management PFE, Express experiments, and more live on my profile.</p>
+          <a class="link" href="https://github.com/kraken-amen" target="_blank" rel="noopener">github.com/kraken-amen →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section__head reveal">
+        <span class="section__label">06 — Contact</span>
+        <h2 class="section__title">Let's talk</h2>
+      </div>
+      <div class="contact-grid">
+        <p class="reveal">
+          I'm open to full-stack, backend, cloud &amp; security roles and creative collaborations.
+          Based in Ben Arous, Tunisia — and available for remote work.
+        </p>
+        <div class="contact-list">
+          <a class="contact-item reveal" href="mailto:krakenamen@gmail.com">
+            <span class="contact-item__label">Email</span>
+            <span class="contact-item__value">krakenamen@gmail.com</span>
+          </a>
+          <a class="contact-item reveal" href="tel:+21627660540">
+            <span class="contact-item__label">Phone</span>
+            <span class="contact-item__value">+216 27 660 540</span>
+          </a>
+          <a class="contact-item reveal" href="https://github.com/kraken-amen" target="_blank" rel="noopener">
+            <span class="contact-item__label">GitHub</span>
+            <span class="contact-item__value">kraken-amen</span>
+          </a>
+          <a class="contact-item reveal" href="https://linkedin.com/in/ouertani-amen-207bb5292/" target="_blank" rel="noopener">
+            <span class="contact-item__label">LinkedIn</span>
+            <span class="contact-item__value">ouertani-amen</span>
+          </a>
+        </div>
+        <div class="cv-links">
+          <a class="btn reveal" href="CV-amen-ouertani-EN.pdf" download>CV — English</a>
+          <a class="btn reveal" href="CV-amen-ouertani-FR.pdf" download>CV — Français</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Amen Allah Ouertani — built clean, no frameworks, no clutter.</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
